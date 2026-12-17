@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Town Builder</string>
+    <string name="town_title">Pine Hollow</string>
+    <string name="town_tagline">A peaceful little kingdom</string>
+    <string name="res_wood">Wood</string>
+    <string name="res_stone">Stone</string>
+    <string name="res_food">Food</string>
+    <string name="res_people">People</string>
+    <string name="next_goal">Next goal</string>
+    <string name="btn_build">Build</string>
+    <string name="btn_research">Research</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_build_here">Build here</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_start_building">▶ Start building</string>
+    <string name="btn_keep_building">Keep building</string>
+    <string name="build_label">BUILD &amp; GROW — PICK A BUILDING, THEN TAP THE LAND</string>
+    <string name="tech_title">Technology</string>
+    <string name="tech_sub">Research upgrades as your town grows — faster gathering, bigger carries, and new buildings. One research at a time.</string>
+    <string name="win_title">A Grand Town!</string>
+    <string name="win_tag">Pine Hollow has flourished</string>
+    <string name="cd_sound">Sound on or off</string>
+    <string name="cd_help">How to play</string>
+    <string name="cd_zoom_in">Zoom in</string>
+    <string name="cd_zoom_out">Zoom out</string>
+    <string name="cd_rot_left">Rotate view left</string>
+    <string name="cd_rot_right">Rotate view right</string>
+    <string name="cd_home">Back to town hall</string>
+    <string name="cd_dismiss">Close</string>
+</resources>

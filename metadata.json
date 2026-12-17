@@ -1,0 +1,8 @@
+{
+  "name": "Town Builder",
+  "description": "A peaceful top-down 3D town-building game. Gather wood, stone, and berries, build houses and workshops, research technology, and grow a hamlet into a grand town.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
